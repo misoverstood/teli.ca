@@ -8,6 +8,6 @@
     "test": "node --test test/contact.test.js"
   },
   "devDependencies": {
-    "wrangler": "4.149.0"
+    "wrangler": "4.173.1"
   }
 }
