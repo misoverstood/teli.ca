@@ -52,8 +52,8 @@ export const services: Service[] = [
     summary: "Microsoft 365, Google Workspace or another provider, set up and secured for the way you work.",
     group: "business",
     searchTarget: "Microsoft 365 setup Toronto",
-    title: "Microsoft 365, Google Workspace and email setup in Toronto",
-    description: "Set up, secure or move your business email and collaboration tools: Microsoft 365 (formerly Office 365), Google Workspace or another provider, for businesses and organizations across the GTA.",
+    title: "Microsoft 365 setup and email help in Toronto",
+    description: "Set up, secure or move your business email: Microsoft 365, Google Workspace or another provider, for businesses and organizations across the GTA.",
     lead: "Whether you're starting fresh, inheriting a setup nobody understands or moving to a new provider, I'll get your email, calendars and files working the way they should, with the right people having the right access.",
     included: [
       "Setup of Microsoft 365 (formerly Office 365), Google Workspace or another provider",
@@ -83,7 +83,7 @@ export const services: Service[] = [
     summary: "Domains under your control, and email that's authenticated and delivered reliably.",
     group: "business",
     searchTarget: "DMARC setup small business",
-    title: "Domain and DNS management, SPF, DKIM and DMARC setup",
+    title: "DMARC, SPF and DKIM setup and DNS management",
     description: "Get control of your domain and DNS, and set up SPF, DKIM and DMARC so your email is authenticated and reaches inboxes instead of spam folders.",
     lead: "Your domain is the foundation of your email and website. I'll make sure you own it, that its DNS records are correct, and that your email passes the checks inbox providers now expect.",
     included: [
@@ -118,8 +118,8 @@ export const services: Service[] = [
     summary: "Strong authentication, managed devices and controlled access for everyone on your team.",
     group: "business",
     searchTarget: "small business cybersecurity Toronto",
-    title: "Small business cybersecurity and device management in Toronto",
-    description: "Practical security for businesses and organizations across the GTA: strong authentication including passkeys, managed devices, password managers, and access granted and removed at the right time.",
+    title: "Small business cybersecurity help in Toronto",
+    description: "Practical security for GTA businesses and organizations: passkeys, managed devices, password managers, and access removed when people leave.",
     lead: "Good security starts with the basics: strong authentication, managed devices, and access that's granted and removed at the right time. I put those in place in a way that protects your business without slowing your team down.",
     included: [
       "Strong authentication, including passkeys and multi-factor sign-in",
@@ -212,7 +212,7 @@ export const services: Service[] = [
     group: "business",
     searchTarget: "SEO setup small business Toronto",
     title: "SEO setup for small businesses in Toronto",
-    description: "Get your website found on Google and Bing: Google Business Profile, Search Console, sitemaps, structured data and on-page basics, set up correctly for businesses and organizations across the GTA.",
+    description: "Get found on Google and Bing: Business Profile, Search Console, sitemaps, structured data and on-page basics, set up correctly for GTA organizations.",
     lead: "A good website only helps if people can find it. I'll set up the foundations search engines look for, so your business shows up when people search for what you do.",
     included: [
       "Google Business Profile and Bing Places set up or cleaned up",
@@ -243,7 +243,7 @@ export const services: Service[] = [
     group: "business",
     searchTarget: "small business automation",
     title: "Small business automation and AI tools",
-    description: "Automate repetitive work by connecting your apps with tools like Zapier, Make or Power Automate, and set up AI tools like Microsoft Copilot safely for your team.",
+    description: "Automate repetitive work by connecting your apps with Zapier, Make or Power Automate, and set up AI tools like Microsoft Copilot safely for your team.",
     lead: "Copying data between apps, chasing approvals and re-entering the same information is slow, tedious work. Automation and AI can take it off your plate, freeing your time for the work that grows your business.",
     included: [
       "Finding the repetitive tasks worth automating",
@@ -273,7 +273,7 @@ export const services: Service[] = [
     summary: "Secure networks, Wi-Fi, backups and devices for your workplace, wherever that is.",
     group: "business",
     searchTarget: "small office IT setup Toronto",
-    title: "Office and home office IT setup in Toronto and the GTA",
+    title: "Small office and home office IT setup in Toronto",
     description: "Secure networks, Wi-Fi, cloud backups and devices for offices and home offices across the GTA, set up properly and documented.",
     lead: "Moving into a new space, adding staff or setting up a home office? I'll set up your network correctly and securely, along with Wi-Fi, backups and devices, so your workplace runs without daily workarounds.",
     included: [
@@ -366,7 +366,7 @@ export const services: Service[] = [
     summary: "Virus removal, tune-ups, resets and new device setup for computers, tablets and phones.",
     group: "personal",
     searchTarget: "computer virus removal Toronto",
-    title: "Computer virus removal, tune-ups and device setup in Toronto",
+    title: "Computer virus removal and tune-ups in Toronto",
     description: "Virus and malware removal, slow computer tune-ups, factory resets and new device setup for computers, tablets and phones across the GTA.",
     lead: "A slow computer, strange pop-ups or a new device to set up? I'll get your computers, tablets and phones running cleanly and securely, with your files and settings where they should be.",
     included: [
